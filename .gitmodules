@@ -1,3 +1,6 @@
-[submodule "rood-reverse_"]
-	path = rood-reverse_
-	url = https://github.com/ser-pounce/rood-reverse
+[submodule "keeks-vs-decomp"]
+	path = keeks-vs-decomp
+	url = https://github.com/Keeeeeeeks/vs-decomp.git
+[submodule "rood-reverse"]
+	path = rood-reverse
+	url = https://github.com/ser-pounce/rood-reverse.git
